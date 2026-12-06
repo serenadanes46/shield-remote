@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A round D-pad with a green OK button, inside the 66dp safe zone of a 108dp adaptive icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#2C3340" android:pathData="M54,25a29,29 0 1,0 0.01,0z" />
+    <path android:fillColor="#76B900" android:pathData="M54,44a10,10 0 1,0 0.01,0z" />
+    <path android:fillColor="#E8EAED" android:pathData="M54,30 L59,36 L49,36 Z" />
+    <path android:fillColor="#E8EAED" android:pathData="M54,78 L49,72 L59,72 Z" />
+    <path android:fillColor="#E8EAED" android:pathData="M30,54 L36,49 L36,59 Z" />
+    <path android:fillColor="#E8EAED" android:pathData="M78,54 L72,59 L72,49 Z" />
+</vector>
